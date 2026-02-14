@@ -1,0 +1,38 @@
+{
+    "name": "knowledge-builder",
+    "version": "0.1.0",
+    "description": "A minimal CLI that transforms generic skills into project-specific configurations for multiple AI coding assistants",
+    "type": "module",
+    "main": "dist/index.js",
+    "bin": {
+        "knowledge-builder": "./dist/cli.js"
+    },
+    "scripts": {
+        "dev": "tsx src/cli.ts",
+        "build": "tsc",
+        "start": "node dist/cli.js"
+    },
+    "keywords": [
+        "cli",
+        "ai",
+        "skills",
+        "cursor",
+        "kilocode",
+        "claude-code"
+    ],
+    "author": "",
+    "license": "MIT",
+    "dependencies": {
+        "openai": "^4.85.0",
+        "@anthropic-ai/sdk": "^0.39.0",
+        "@google/generative-ai": "^0.21.0"
+    },
+    "devDependencies": {
+        "typescript": "^5.7.3",
+        "tsx": "^4.19.2",
+        "@types/node": "^22.13.0"
+    },
+    "engines": {
+        "node": ">=18.0.0"
+    }
+}
